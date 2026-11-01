@@ -1,0 +1,9 @@
+.env
+unknown/
+captures/
+known_faces/
+face/
+face_model.yml
+face_labels.pkl
+__pycache__/
+tempCodeRunnerFile*
